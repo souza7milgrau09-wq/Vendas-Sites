@@ -1,0 +1,71 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Fundo bonito */
+body {
+    background: url('img/fundo.jpg') no-repeat center center fixed;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Container central */
+.container {
+    background: rgba(0,0,0,0.6);
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    color: #fff;
+    max-width: 600px;
+}
+
+/* Titulo principal */
+.titulo {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    color: #ffd700; /* dourado */
+    text-shadow: 2px 2px 5px #000;
+}
+
+/* Subtitulo */
+.subtitulo {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+/* Planos */
+.planos {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.plano {
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+    border-radius: 10px;
+    width: 150px;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.plano:hover {
+    transform: scale(1.1);
+    background: rgba(255,255,255,0.2);
+}
+
+.plano h2 {
+    margin-bottom: 10px;
+}
+
+.plano p {
+    font-size: 1.5em;
+    font-weight: bold;
+}
